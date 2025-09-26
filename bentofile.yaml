@@ -1,0 +1,15 @@
+service: "service.py:service"
+labels:
+    owner: "me"
+    project: "movie_recommender"
+include:
+    - "models/"
+    - "data/"
+    - "service.py"
+python:
+    packages:
+        - pandas
+        - scikit-learn
+        - scikit-surprise
+        - joblib
+        - bentoml
